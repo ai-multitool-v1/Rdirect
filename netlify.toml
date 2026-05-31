@@ -1,0 +1,5 @@
+[[redirects]]
+from = "/*"
+to = "https://ai-multitool.pages.dev/update/:splat"
+status = 301
+force = true
