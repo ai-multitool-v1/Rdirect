@@ -1,5 +1,5 @@
 [[redirects]]
 from = "/*"
-to = "https://ai-multitool.pages.dev/update/:splat"
+to = "https://ai-multitool.pages.dev/:splat"
 status = 301
 force = true
