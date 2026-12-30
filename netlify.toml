@@ -1,5 +1,5 @@
-[[redirects]]
-from = "/*"
-to = "https://ai-multitool.pages.dev/:splat"
-status = 301
-force = true
+[build]
+  publish = "."
+
+[build.processing]
+  skip_processing = true
