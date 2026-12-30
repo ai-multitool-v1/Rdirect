@@ -3,3 +3,13 @@
 
 [build.processing]
   skip_processing = true
+
+# Permanent site migration: every Netlify URL now 301-redirects to Cloudflare Pages,
+# the only host. Google consolidates the old Netlify URLs into the Cloudflare pages.
+# NOTE to owner: once Google Search Console shows zero ai-multitool.netlify.app URLs
+# left indexed (give it ~4-6 weeks), you can delete this Netlify site and this repo.
+[[redirects]]
+  from = "/*"
+  to = "https://ai-multitool.pages.dev/:splat"
+  status = 301
+  force = true
